@@ -1,0 +1,9 @@
+journey_id,path,revenue
+1,Paid Search>Email>Direct,120
+2,Social>Paid Search,80
+3,Organic>Direct,60
+4,Social>Email>Email,100
+5,Paid Search,50
+6,Organic>Social>Direct,90
+7,Email>Direct,70
+8,Social>Organic>Paid Search,110
